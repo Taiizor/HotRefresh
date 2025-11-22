@@ -1,0 +1,15 @@
+{
+  "project": "BlazorWasmExample.Client.csproj",
+  "watch": [
+    "**/*.razor",
+    "**/*.cs",
+    "wwwroot/**/*.css"
+  ],
+  "ignore": [
+    "bin/**",
+    "obj/**"
+  ],
+  "logLevel": "info",
+  "fullPageReloadDelayMs": 200,
+  "webSocketEndpoint": "/_blazor_hotrefresh"
+}
